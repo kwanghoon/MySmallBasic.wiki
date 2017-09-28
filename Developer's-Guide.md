@@ -20,6 +20,7 @@
          * sb_grammar_rule.txt
          * sb_parsing_table.txt
          * sb_state_trans.txt
+     - Be careful not to change the three text files.
      - We extend the basic grammar of SmallBasic to allow programmers to have (recursive) functions
        by writing a new extended grammar in <a href="https://github.com/kwanghoon/genlrparser/tree/master/grm/smallbasic">here (sb_ext_grammar_rule.txt, sb_ext_parsing_table.txt, sb_ext_state_trans.txt)</a>
 
