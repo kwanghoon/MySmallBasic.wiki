@@ -70,8 +70,9 @@ width=1200 height=400/>
   * Reading and writing fields of a Small Basic library requires library developers to keep some protocols. 
   * Functions have also some protocols for library developers to follow. 
 
-- Fields are used either as in read mode or as in write mode. Graphic.Width and Graphics.Height are usually referred to resize Windows, and so they are use in write mode. Clock.Day is usually read to know which day is today, and so it is used in read mode. After writing a field of a Small Basic library, some action associated with  the field should be taken. For example, when one sets GraphicsWindows.Width to be 640, the window width should be changed accordingly. So, our evaluator calls GraphicWindow.notifyFieldAssign("Width") just after setting a field of a library. 
-  * On the other hand, there is a case where one should take an action before reading an associated field of a Small Basic library. For example, Clock.Day should be set with today just before a Small Basic program reads it. So, our evaluator calls Clock.notifyFieldRead("Day") just before the Small Basic program reads it. 
+- Fields are used either as in read mode or as in write mode. Graphic.Width and Graphics.Height are usually referred to resize Windows, and so they are use in write mode. Clock.Day is usually read to know which day is today, and so it is used in read mode. 
+  * For a field in write mode, after writing the field, some action associated with  the field should be taken. For example, when one sets GraphicsWindows.Width to be 640, the window width should be changed accordingly. So, our evaluator calls GraphicWindow.notifyFieldAssign("Width") just after setting a field of a library. 
+  * On the other hand, for a field in read mode, one should take an action before reading an associated field of a Small Basic library. For example, Clock.Day should be set with today just before a Small Basic program reads it. So, our evaluator calls Clock.notifyFieldRead("Day") just before the Small Basic program reads it. 
   * Note that the Java class has the same name as Small Basic library. For example, Small Basic GraphicsWindow library is implemented by GraphicsWindow class written in Java. 
   
 ```
@@ -103,4 +104,25 @@ public class Clock {
   ...
 }
 ```
-- Functions are 
+- Every Small Basic library function is implemented by the same named Java method. A Small Basic function can have the variable number of arguments. 
+  * Let us consider an example of Math.Sin function as follows
+
+```
+// Math.java
+package com.coducation.smallbasic.lib;
+
+public class Math {
+  ...
+  public static void Value Sin(ArrayList<Value> args) {
+    if (args.size() == 1) {
+     Value sin_arg = args.get(0);
+     ...
+     double dbl_arg = ...;
+     return new DoubleV(java.lang.Math.sin(dbl_arg);
+    }
+    else {
+     throw InterpretException(“Sin : Unexpected # of args: ” + args.size());
+    }
+  }
+}
+```
