@@ -4,7 +4,7 @@
 - These AST classes are in src/com/coducation/smallbasic/ directory.
  
 <img src="https://github.com/kwanghoon/MySmallBasic/blob/master/MySmallBasic/docs/MySmallBasic_AST_ClassDiagram.gif" 
-width=860 height=500/>
+width=1200 height=400/>
 
 ## An Overview of the Internal Process of MySmallBasic
 - Every Small Basic program in MySmallBasic goes through the following steps:
