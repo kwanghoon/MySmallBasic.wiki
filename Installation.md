@@ -1,1 +1,23 @@
 # How to install
+
+## Using Eclipse
+- File -> Import -> Git (Project from Git) -> Clone URI with  (https://github.com/kwanghoon/MySmallBasic)
+- Create a project by choosing "Import existing Eclipse projects"
+- Press the mouse right button on src/com.coducation.smallbasic.gui/MySmallBasicGui.java -> Run As -> Java Application
+
+## Using Shell
+    // Download the project
+    git clone https://github.com/kwanghoon/MySmallBasic
+    cd MySmallBasic
+
+    // Download JUnit library, for example, 
+    wget -O ./lib/junit-4.12.jar http://search.maven.org/remotecontent?filepath=junit/junit/4.12/junit-4.12.jar
+    
+    // Compile the project 
+    find . -name "*.java" > sources.txt
+    javac -d bin -cp "./lib/*" @sources.txt
+
+    // Run MySmallBasic GUI
+    java -cp "./lib/*;./bin/" com.coducation.smallbasic.gui.MySmallBasicGUI
+
+    // or Run run.bat on Windows
