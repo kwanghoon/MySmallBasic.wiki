@@ -129,3 +129,11 @@ public class Math {
   }
 }
 ```
+
+## The Architecture of Small Basic Debugger in Java
+
+- The Small Basic debugger allows programmers to debug their Small Basic programs directly. 
+  * It provides a set of debugging functions as: start/stop debugging, set/unset breakpoints, step/continue, and watching variables and arrays. 
+  * The debugger is implemented with Java Debug Interface (JDI), Java Debug Wire Protocol (JDWP) and Java Tool Interface (lib/tools.jar), as shown in the following architecture diagram.
+
+<img src="https://github.com/kwanghoon/MySmallBasic/blob/master/MySmallBasic/docs/debugger_architecture.png" />
