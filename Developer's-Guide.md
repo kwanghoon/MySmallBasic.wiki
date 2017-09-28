@@ -1,4 +1,4 @@
-## Abstract syntax tree classes for Small Basic
+## Abstract Syntax Tree Classes for Small Basic
 - MySmallBasic supports all features of Small Basic with 12 keywords
 - Stmt and Expr are two base classes for the other statement and expression classes inherit. Value is another base class for representing values such as string, number, boolean, and array. 
 - These AST classes are in src/com/coducation/smallbasic/ directory.
@@ -28,7 +28,9 @@ width=1200 height=400/>
 - Basic Block Transformation
   * This step transforms an AST from the previous parsing step into a forest of ASTs each with a label. A basic block is a simple sequence of more than zero statements where no statement can go out of this block in the middle and there is no way to come in the middle of this block. 
   * SmallBasic allows a very free form of Goto statements, which cannot be easily supported by block-structured programming languages such as Java. So, we divide a SmallBasic program into a list of basic blocks where only the end of each basic block is allowed for a Goto statement to be placed. The end of each block can be a Goto statement, and the other statements than that cannot be Goto statements. 
+
   * For example,
+- ...
 
 
      $main:
