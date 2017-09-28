@@ -20,4 +20,5 @@
     // Run MySmallBasic GUI on Windows
     java -cp "./lib/*;./bin/" com.coducation.smallbasic.gui.MySmallBasicGUI
 
-    // or Run run.bat on Windows
+    // or Run it on Windows
+    run.bat
