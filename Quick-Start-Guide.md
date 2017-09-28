@@ -25,3 +25,6 @@
      5. Or, Run it on Windows
 
        run.bat
+
+## Prebuilt Package
+- Will be soon available!!
