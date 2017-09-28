@@ -1,4 +1,4 @@
-# How to install
+# Quick Start Guide
 
 ## Using Eclipse
 - File -> Import -> Git (Project from Git) -> Clone URI with  (https://github.com/kwanghoon/MySmallBasic)
