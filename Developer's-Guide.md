@@ -137,3 +137,42 @@ public class Math {
   * The debugger is implemented with Java Debug Interface (JDI), Java Debug Wire Protocol (JDWP) and Java Tool Interface (lib/tools.jar), as shown in the following architecture diagram.
 
 <img src="https://github.com/kwanghoon/MySmallBasic/blob/master/MySmallBasic/docs/debugger_architecture.png" />
+
+
+
+## The Directory Structure of the MySmallBasic Project
+
+- MySmallBasic
+  * The top-level directory of the project
+  * The parser relevant text files
+     - sb_grammar_rule.txt (Small Basic LALR(1) Grammar)
+     - sb_parsing_table.txt 
+     - sb_state_trans.txt
+  * run.bat (for a quick start on Windows)
+
+- MySmallBasic/src
+  * The source directory 
+
+- MySmallBasic/src/com/coducation/smallbasic
+  * MySmallBasic evaluator, abstract syntax tree classes (Stmt, Expr, etc), lexer, parser, AST transformation, and so on
+
+- MySmallBasic/src/com/coducation/smallbasic/gui
+  * MySmallBasic GUI and debugger
+
+- MySmallBasic/src/com/coducation/smallbasic/lib
+  * MySmallBasic library implementation of the standard Small Basic libraries and the extended libraries.
+
+- MySmallBasic/docs
+  * the document directory
+
+- MySmallBasic/lib
+  * Java libraries used for implementing Small Basic libraries and debugger
+
+- MySmallBasic/Sample
+  * Small Basic tutorial example programs
+
+- MySmallBasic/regressiontest
+  * Small Basic programs for testing the language features of MySmallBasic and the libraries
+
+- MySmallBasic/resource/
+  * Pictures, sounds, and the other resource files used for MySmallBasic GUI and libraries.
