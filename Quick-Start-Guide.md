@@ -1,11 +1,9 @@
-# Quick Start Guide
-
-## Using Eclipse
+# Using Eclipse
 - File -> Import -> Git (Project from Git) -> Clone URI with  (https://github.com/kwanghoon/MySmallBasic)
 - Create a project by choosing "Import existing Eclipse projects"
 - Press the mouse right button on src/com.coducation.smallbasic.gui/MySmallBasicGui.java -> Run As -> Java Application
 
-## Using Shell
+# Using Shell
     // Download the project
     git clone https://github.com/kwanghoon/MySmallBasic
     cd MySmallBasic
