@@ -26,9 +26,20 @@ width=1200 height=400/>
        by writing a new extended grammar in <a href="https://github.com/kwanghoon/genlrparser/tree/master/grm/smallbasic">here (sb_ext_grammar_rule.txt, sb_ext_parsing_table.txt, sb_ext_state_trans.txt)</a>
 
 - Basic Block Transformation
-* ghi
-* jkl
+  * This step transforms an AST from the previous parsing step into a forest of ASTs each with a label. A basic block is a simple sequence of more than zero statements where no statement can go out of this block in the middle and there is no way to come in the middle of this block. 
+  * SmallBasic allows a very free form of Goto statements, which cannot be easily supported by block-structured programming languages such as Java. So, we divide a SmallBasic program into a list of basic blocks where only the end of each basic block is allowed for a Goto statement to be placed. The end of each block can be a Goto statement, and the other statements than that cannot be Goto statements. 
+  * For example,
 
-- Evaluatoion
-* mno
-* qpr
+
+     $main:
+        Goto $L0
+     $L0:
+        I = 1
+        Goto $L1
+     $L1:
+        If 1.0 <= 0.0 And I < 20 Or 1.0 > 0.0 And I >= 20 Then
+           pic = Flickr.GetRandomPicture("mountains, river")
+           GraphicsWindow.DrawResizedImage(pic, 0, 0, 640, 480) 
+           I = I + 1.0
+           Goto $L1
+        EndIf
