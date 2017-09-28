@@ -4,19 +4,20 @@
 - Press the mouse right button on src/com.coducation.smallbasic.gui/MySmallBasicGui.java -> Run As -> Java Application
 
 ## Using Shell
-    // Download the project
+
+- Download the project
     git clone https://github.com/kwanghoon/MySmallBasic
     cd MySmallBasic/MySmallBasic
 
-    // Download JUnit library into ./lib/, for example, 
+- Download JUnit library into ./lib/, for example, 
     wget -O ./lib/junit-4.12.jar http://search.maven.org/remotecontent?filepath=junit/junit/4.12/junit-4.12.jar
     
-    // Compile all Java files in the project into ./bin/
+- Compile all Java files in the project into ./bin/
     find . -name "*.java" > sources.txt
     javac -d bin -cp "./lib/*" @sources.txt
 
-    // Run MySmallBasic GUI on Windows
+- Run MySmallBasic GUI on Windows
     java -cp "./lib/*;./bin/" com.coducation.smallbasic.gui.MySmallBasicGUI
 
-    // or Run it on Windows
+- Or, Run it on Windows
     run.bat
