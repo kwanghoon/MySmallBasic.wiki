@@ -6,12 +6,12 @@
 ## Using Shell
     // Download the project
     git clone https://github.com/kwanghoon/MySmallBasic
-    cd MySmallBasic
+    cd MySmallBasic/MySmallBasic
 
-    // Download JUnit library, for example, 
+    // Download JUnit library into ./lib/, for example, 
     wget -O ./lib/junit-4.12.jar http://search.maven.org/remotecontent?filepath=junit/junit/4.12/junit-4.12.jar
     
-    // Compile the project 
+    // Compile all Java files in the project into ./bin/
     find . -name "*.java" > sources.txt
     javac -d bin -cp "./lib/*" @sources.txt
 
