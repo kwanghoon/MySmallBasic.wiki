@@ -17,7 +17,7 @@
     find . -name "*.java" > sources.txt
     javac -d bin -cp "./lib/*" @sources.txt
 
-    // Run MySmallBasic GUI
+    // Run MySmallBasic GUI on Windows
     java -cp "./lib/*;./bin/" com.coducation.smallbasic.gui.MySmallBasicGUI
 
     // or Run run.bat on Windows
