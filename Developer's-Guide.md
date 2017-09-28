@@ -105,7 +105,10 @@ public class Clock {
 }
 ```
 - Every Small Basic library function is implemented by the same named Java method. A Small Basic function can have the variable number of arguments. 
-  * Let us consider an example of Math.Sin function as follows
+  * Let us consider an example of Math.Sin function below.
+  * The Java method Math.Sin implements the Small Basic Math.Sin function. It takes a single argument of class `ArrayList<Value>`, whose object can hold a list of values of class `Value`. Note `Value` is a class representing arbitrary Small Basic values in our evaluator. 
+  * The first thing inside the implementing method is to check the number of arguments, e.g., one in the example. When the number of arguments does not match with what is expected, it is implemented to throw an exception with `InterpreteException`. 
+  * Once the number of arguments is satisfied, the types of arguments should be examined. Small Basic is a dynamically typed programming language with only one type string internally. Number and boolean are convertible to string, and even an array can be converted to a string in some form. So the arguments should be properly converted to what the function expects before the function operation is performed. 
 
 ```
 // Math.java
