@@ -28,3 +28,6 @@
 
 ## Prebuilt Package
 - Will be soon available!!
+
+## Caveat
+- We intend MySmallBasic to be self-contained. It contains all external libraries such as jansi, jl, and so on. The only missing external library is for VLC that is required to make use of Video library in MySmallBasic. To use  Video library in your Smallbasic programs, you need to install VLC on your operating system first. 
