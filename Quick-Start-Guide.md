@@ -26,9 +26,15 @@
 
        run.bat
 
-## Prebuilt Package (Tested on Windows)
+## Prebuilt Package
+1. For Ubuntu linux and Windows
+- [Download mysmallbasic-1-0-3.zip](https://drive.google.com/file/d/1rVswHQ2N-7s6JdAZw-M5-M24DT0k8gs-/view?usp=sharing)
+- Unzip it, change directory to MySmallBasic, and run run.sh on Ubuntu linux (Tested on Ubunutu linux)
+
+2. For Windows
 - [Download mysmallbasic-1-0-2.zip] (https://drive.google.com/open?id=1499JN0-m83QveWYliEB0eXoplAGh9_SN)
-- Unzip it, change directory to MySmallBasic, and run run.bat on Windows
+- Unzip it, change directory to MySmallBasic, and run run.bat on Windows (Testind on Windows)
+
 
 ## Caveat
 - We intend MySmallBasic to be self-contained. It contains all external libraries such as jansi, jl, and so on. The only missing external library is for VLC that is required to make use of Video library in MySmallBasic. To use  Video library in your Smallbasic programs, you need to install VLC on your operating system first. 
