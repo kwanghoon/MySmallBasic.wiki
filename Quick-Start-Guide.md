@@ -29,7 +29,8 @@
 ## Prebuilt Package
 1. For Ubuntu linux and Windows
 - [Download mysmallbasic-1-0-3.zip](https://drive.google.com/file/d/1rVswHQ2N-7s6JdAZw-M5-M24DT0k8gs-/view?usp=sharing)
-- Unzip it, change directory to MySmallBasic, and run run.sh on Ubuntu linux (Tested on Ubunutu linux)
+- Unzip it, and change directory to MySmallBasic
+- run run.sh on Ubuntu linux and run.bat on Windows
 
 2. For Windows
 - [Download mysmallbasic-1-0-2.zip](https://drive.google.com/open?id=1499JN0-m83QveWYliEB0eXoplAGh9_SN)
