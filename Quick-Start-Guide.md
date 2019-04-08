@@ -27,12 +27,12 @@
        run.bat
 
 ## Prebuilt Package
-1. [Download mysmallbasic-1-0-3.zip](https://drive.google.com/file/d/1rVswHQ2N-7s6JdAZw-M5-M24DT0k8gs-/view?usp=sharing)
+1. [mysmallbasic-1-0-3.zip](https://drive.google.com/file/d/1rVswHQ2N-7s6JdAZw-M5-M24DT0k8gs-/view?usp=sharing)
 - Tested on Ubuntu linux and Windows
 - Unzip it, and change directory to MySmallBasic
 - run run.sh on Ubuntu linux and run.bat on Windows
 
-2. [Download mysmallbasic-1-0-2.zip](https://drive.google.com/open?id=1499JN0-m83QveWYliEB0eXoplAGh9_SN)
+2. [mysmallbasic-1-0-2.zip](https://drive.google.com/open?id=1499JN0-m83QveWYliEB0eXoplAGh9_SN)
 - Tested on Windows
 - Unzip it, change directory to MySmallBasic, and run run.bat on Windows (Testind on Windows)
 
