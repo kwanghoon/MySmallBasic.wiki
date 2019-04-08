@@ -32,7 +32,7 @@
 - Unzip it, change directory to MySmallBasic, and run run.sh on Ubuntu linux (Tested on Ubunutu linux)
 
 2. For Windows
-- [Download mysmallbasic-1-0-2.zip] (https://drive.google.com/open?id=1499JN0-m83QveWYliEB0eXoplAGh9_SN)
+- [Download mysmallbasic-1-0-2.zip](https://drive.google.com/open?id=1499JN0-m83QveWYliEB0eXoplAGh9_SN)
 - Unzip it, change directory to MySmallBasic, and run run.bat on Windows (Testind on Windows)
 
 
