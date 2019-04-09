@@ -33,6 +33,10 @@
 
        java -cp "./lib/*;./bin/" com.coducation.smallbasic.gui.MySmallBasicGUI
 
+     4-1. You can run your SB programs directly without using GUI as
+
+       java -cp "./lib/*;./bin/" com.coducation.smallbasic.MySmallBasicMain HelloWorld.sb 
+
      5. Or, Run it on Windows
 
        run.bat
